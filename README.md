@@ -23,10 +23,9 @@
 |---|---|
 | **Experiment** | Ex. No. 3 |
 | **Title** | Advanced Prompt Engineering Techniques |
-| **Date** | __________________ |
-| **Register Number** | __________________ |
-| **Name** | __________________ |
-
+| **Date** | 1/12/2026 |
+| **Register Number** | 212225040075 |
+| **Name** |Dhivakar B |
 ## 1. Aim
 
 To understand and apply four prompt engineering techniques—**Straightforward Prompting, Tabular Format Prompting, Missing Word Prompting, and Preceding Question Prompting**—by designing prompts for an AI-powered customer support chatbot and comparing the resulting responses.
