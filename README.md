@@ -11,6 +11,10 @@
   Straightforward · Tabular Format · Missing Word · Preceding Question
 </p>
 
+<p align="center">
+  <img src="images/prompt-techniques.svg" alt="Infographic showing the four prompt engineering techniques" width="100%" />
+</p>
+
 ---
 
 ## Experiment Details
@@ -165,7 +169,7 @@ Use a calm and helpful tone.
 
 The same four prompts can be tested in **ChatGPT, Google Gemini and Anthropic Claude**. For a fair comparison, paste the exact same prompt into each tool, use a fresh chat for each test, and do not add extra instructions to only one tool.
 
-**Important note about the results:** The sample chatbot responses in Section 3 are representative examples prepared to demonstrate the expected format. They are not claimed to be verified outputs captured from ChatGPT, Gemini or Claude. The scorecard below is an illustrative evaluation framework, not a measured benchmark. Replace or confirm the observations after running the prompts in each tool for your submission.
+**Important note about the results:** The sample chatbot responses in Section 3 are representative examples prepared to demonstrate the expected format. They are not claimed to be verified outputs captured from ChatGPT, Gemini or Claude. The scorecard below is an evaluation worksheet, not a measured benchmark. Complete it after running the prompts in each tool for your submission.
 
 ### 5.1 Evaluation Criteria
 
@@ -210,6 +214,10 @@ For every tool and prompt, record whether it:
 Do not select a “best” tool based only on writing style. Prefer the tool that follows the instructions, stays grounded in the supplied information, gives useful answers and handles customer data safely.
 
 ## 6. Overall Workflow
+
+<p align="center">
+  <img src="images/customer-support-workflow.svg" alt="Customer support chatbot workflow from customer query through classification, prompt selection and response review" width="100%" />
+</p>
 
 ```mermaid
 flowchart TD
